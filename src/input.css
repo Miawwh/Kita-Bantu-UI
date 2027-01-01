@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --font-poppins: "Poppins", ui-sans-serif, system-ui, sans-serif;
+
+  --color-pink-kb:#FE9AA0;
+  --color-gray-article:#4A4A4A;
+  --color-gray-line:#EFF0F1;
+
+  --text-info:13px;
+}
+
+@layer components{
+  nav{
+    @apply bg-pink-kb w-full py-2 top-0 sticky;
+  }
+
+  body{
+    @apply bg-slate-100 font-poppins;
+  }
+
+  .card-category{
+    @apply bg-[#F7F7F8] p-7 rounded-lg text-gray-600 font-semibold text-xl h-40;
+  }
+}
